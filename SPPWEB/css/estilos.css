@@ -34,6 +34,31 @@ main {
     margin: 20px auto;
     border-radius: 8px;
 }
+.mision-vision {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.cuadro {
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 40%;
+    min-width: 250px;
+}
+
+.cuadro h3 {
+    color: #003366;
+    text-align: center;
+}
+
+.cuadro p {
+    text-align: justify;
+}
 
 footer {
     text-align: center;

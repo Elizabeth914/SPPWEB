@@ -6,11 +6,19 @@
     diseño web y soluciones informáticas. Contamos con un equipo comprometido en brindar 
     servicios personalizados y de alta calidad.</p>
 
-    <h3>Misión</h3>
-    <p>Brindar soluciones tecnológicas innovadoras que impulsen el crecimiento de nuestros clientes.</p>
+    <div class="mision-vision">
+            <div class="cuadro">
+                <h3>Misión</h3>
+                <img src="./images/Mission.png" alt="Mission" height=200px with=300px >
+                <p>Brindar soluciones tecnológicas innovadoras que impulsen el crecimiento de nuestros clientes.</p>
+            </div>
 
-    <h3>Visión</h3>
-    <p>Ser una empresa líder en el desarrollo tecnológico en El Salvador y Centroamérica.</p>
+            <div class="cuadro">
+                <h3>Visión</h3>
+                <img src="./images/Vision.png" alt="Mision" height=200px with=300px text-align=center>
+                <p>Ser una empresa líder en el desarrollo tecnológico en El Salvador y Centroamérica.</p>
+            </div>
+        </div>
 </section>
 
 <?php include('includes/footer.php'); ?>
